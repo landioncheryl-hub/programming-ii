@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Academic Dashboard - Cheryl Veraño Ladion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Academic Dashboard</h1>
+    <p>Programming II | Hands-On Activity 01</p>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#schedule">Class Schedule</a>
+      <a href="#announcements">Announcements</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="dashboard" class="card-box">
+      <h2>Student Information</h2>
+      <p><strong>Student Name:</strong> Cheryl Veraño</p>
+      <p><strong>Course:</strong> BSIT - Bachelor of Science in Information Technology</p>
+      <p><strong>Year Level:</strong> First Year</p>
+      <p><strong>Section:</strong> BSIT 1-A</p>
+      <p><strong>Academic Year:</strong> 2026-2027</p>
+      <p><strong>Semester:</strong> First Semester</p>
+    </section>
+
+
+    <section class="overview">
+      <h2>Academic Overview</h2>
+      <div class="cards">
+        <div class="summary-card"><h3>5</h3><p>Total Enrolled Subjects</p></div>
+        <div class="summary-card"><h3>16</h3><p>Total Academic Units</p></div>
+        <div class="summary-card"><h3>3</h3><p>Pending Activities</p></div>
+        <div class="summary-card"><h3>7</h3><p>Completed Activities</p></div>
+      </div>
+    </section>
+
+    <section id="subjects">
+      <h2>Enrolled Subjects</h2>
+      <table>
+        <thead>
+          <tr><th>Subject Code</th><th>Subject Description</th><th>Instructor</th><th>Number of Units</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>IT 101</td><td>Introduction to Computing</td><td>Sir Jaypee</td><td>3</td></tr>
+          <tr><td>PROG 2</td><td>Programming II</td><td>Sir Jet</td><td>3</td></tr>
+          <tr><td>MATH 1</td><td>Discrete Math</td><td>Ma'am Amit</td><td>3</td></tr>
+          <tr><td>ENG 1</td><td>Purposive Communication</td><td>Ma'am Reluya</td><td>3</td></tr>
+          <tr><td>PE 1</td><td>PathFit</td><td>Ma'am Abellera</td><td>2</td></tr>
+          <tr><td>NSTP 1</td><td>National Service Training Program 1</td><td>Sir Clint</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  
+    <section id="schedule">
+      <h2>Weekly Class Schedule</h2>
+      <table>
+        <thead>
+          <tr><th>Day</th><th>Subject</th><th>Time</th><th>Room</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>Programming II</td><td>8:00 - 10:00 AM</td><td>Lab 1</td></tr>
+          <tr><td>Tuesday</td><td>Introduction to Computing</td><td>10:00 - 12:00 PM</td><td>Lab 2</td></tr>
+          <tr><td>Wednesday</td><td>  Discrete Math</td><td>1:00 - 3:00 PM</td><td>Room 3</td></tr>
+          <tr><td>Thursday</td><td>Purposive Communication</td><td>8:00 - 10:00 AM</td><td>Room 4</td></tr>
+          <tr><td>Friday</td><td>PathFit</td><td>3:00 - 5:00 PM</td><td>Gym</td></tr>
+          <tr><td>Saturday</td><td>NSTP 1</td><td>8:00 - 11:00 AM</td><td>Covered Court</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="announcements">
+      <h2>Announcements</h2>
+      <ul>
+        <li><strong>Upcoming Prelim Examination:</strong> Prelim exam will be on next week. Please review all lessons from Week 1 to Week 4.</li>
+        <li><strong>Laboratory Activity Submission:</strong> Submit your Week 1 Hands-On Activity in GitHub and Google Classroom before Friday, 11:59 PM.</li>
+        <li><strong>Class Schedule Update:</strong> Programming II class on Monday will move to 9:00 AM due to faculty meeting.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Academic Task Reminders</h2>
+      <ul>
+        <li>Programming II Activity — <span class="pending">Pending</span></li>
+        <li>Mathematics Assignment — <span class="completed">Completed</span></li>
+        <li>Reading Assignment — <span class="pending">Pending</span></li>
+        <li>Introduction to Computing Lab — <span class="completed">Completed</span></li>
+      </ul>
+    </section>
+  </main>
+
+  
+
+</body>
+</html>
